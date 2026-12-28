@@ -216,7 +216,7 @@ $('art').innerHTML=stacks(6666);
 
 // ---------- pokój i synchronizacja
 let S=null,room='',L=null,got=false,opened=0;
-const URLS=self.__BROKERS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
+const URLS=self.__BROKERS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt'];
 let links=[],timer=0;
 const topic=()=>'zetony-do-pokera/v1/'+room;
 const keep=()=>{save('zetony-'+room,{S,mine:L.mine})};
